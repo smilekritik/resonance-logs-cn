@@ -1,5 +1,11 @@
 # Resonance Logs CN
 
+## Fork status
+
+Archived localization fork of [fudiyangjin/resonance-logs-cn](https://github.com/fudiyangjin/resonance-logs-cn). This snapshot adds English/Chinese UI localization, language switching, localized game-data JSON loading, and fixes to language selection and translated DPS/skill views. The combat meter and its original features come from upstream.
+
+No binaries were released from this fork. To build this version from source on Windows, follow the original setup below (Node.js, Rust, Windows build tools, then `npm install` and `npm run tauri build`). The Releases link below refers to upstream installers, not this fork.
+
 [Blue Protocol: Star Resonance](https://www.starresonance.com/) 战斗数据分析桌面应用，支持实时 DPS 统计、Buff 监控、技能 CD 展示等功能。
 
 本项目修改自 [resonance-logs](https://github.com/resonance-logs/resonance-logs)
